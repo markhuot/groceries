@@ -31,26 +31,9 @@
             font-size: 1.1rem;
         }
         
-        .category {
-            background: white;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 25px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        
-        .category-title {
-            color: #2c3e50;
-            font-size: 1.5rem;
-            font-weight: 600;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e0e0e0;
-        }
-        
         .products {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            grid-template-columns: repeat(4, 1fr);
             gap: 20px;
         }
         
@@ -62,6 +45,8 @@
             border-radius: 6px;
             background: #fafafa;
             transition: box-shadow 0.2s;
+            page-break-inside: avoid;
+            break-inside: avoid;
         }
         
         .product:hover {
@@ -87,26 +72,49 @@
             min-height: 40px;
         }
         
+        .product-name .quantity {
+            color: #d62828;
+            font-weight: 600;
+        }
+        
         .product-aisle {
-            color: #666;
-            font-size: 0.9rem;
+            color: #d62828;
+            font-size: 1.1rem;
+            font-weight: 600;
             margin-top: auto;
             padding-top: 10px;
             border-top: 1px solid #e0e0e0;
         }
         
-        .aisle-label {
-            font-weight: 600;
-            color: #d62828;
+        .product-notes {
+            color: #666;
+            font-size: 0.85rem;
+            font-style: italic;
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed #e0e0e0;
+            line-height: 1.4;
         }
         
+        @media (max-width: 1024px) {
+            .products {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
         @media (max-width: 768px) {
             .products {
-                grid-template-columns: 1fr;
+                grid-template-columns: repeat(2, 1fr);
             }
             
             h1 {
                 font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .products {
+                grid-template-columns: 1fr;
             }
         }
 
@@ -125,59 +133,38 @@
             .subtitle {
                 display: none;
             }
-            .category {
-                page-break-inside: avoid;
-                margin-bottom: 10px;
-                padding: 8px;
-                box-shadow: none;
-            }
-            .category-title {
-                font-size: 1.1rem;
-                margin-bottom: 8px;
-                padding-bottom: 4px;
-            }
             .products {
-                gap: 6px;
-                grid-template-columns: repeat(4, 1fr);
+                gap: 8px;
+                grid-template-columns: repeat(2, 1fr);
             }
             .product {
                 page-break-inside: avoid;
-                padding: 4px;
+                break-inside: avoid;
+                padding: 10px;
                 box-shadow: none;
+                display: block;
             }
             .product-image {
-                height: 70px;
-                margin-bottom: 6px;
-                padding: 3px;
+                height: 120px;
+                margin-bottom: 8px;
+                padding: 5px;
+                display: block;
             }
             .product-name {
-                font-size: 0.65rem;
+                font-size: 0.75rem;
                 min-height: auto;
-                margin-bottom: 4px;
-                line-height: 1.2;
-            }
-            .product-aisle {
-                font-size: 0.6rem;
-                padding-top: 4px;
-            }
-            .product {
-                page-break-inside: avoid;
-                padding: 6px;
-            }
-            .product-image {
-                height: 70px;
                 margin-bottom: 6px;
-                padding: 3px;
-            }
-            .product-name {
-                font-size: 0.65rem;
-                min-height: auto;
-                margin-bottom: 4px;
-                line-height: 1.2;
+                line-height: 1.3;
+                display: block;
             }
             .product-aisle {
-                font-size: 0.6rem;
-                padding-top: 4px;
+                font-size: 1.75rem;
+                padding-top: 6px;
+                display: block;
+            }
+            .product-notes {
+                font-size: 0.65rem;
+                display: block;
             }
         }
     </style>
@@ -186,101 +173,91 @@
     <h1>Groceries</h1>
     <p class="subtitle">Wegmans - Cherry Hill, NJ</p>
     
-    <div class="category">
-        <h2 class="category-title">Produce</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/58110_PrimaryImage?v=4.1" alt="Wegmans Organic Apple Slices, 5 Snack Packs" class="product-image">
-                <div class="product-name">Wegmans Organic Apple Slices, 5 Snack Packs</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> Produce</div>
-            </div>
+    <div class="products">
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/59566_PrimaryImage?v=1.1" alt="Wegmans Hash Brown Patties" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Wegmans Hash Brown Patties</div>
+            <div class="product-aisle">08A</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Dairy</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/94427_PrimaryImage?v=3.1" alt="Wegmans Vitamin D Whole Milk" class="product-image">
-                <div class="product-name">Wegmans Vitamin D Whole Milk</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> Dairy</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/939968_PrimaryImage?v=3.1" alt="Mike's Amazing Mayonnaise, Real" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Mike's Amazing Mayonnaise, Real</div>
+            <div class="product-aisle">12B</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Deli</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/34674_PrimaryImage?v=12.1" alt="Wegmans Mild Sliced Gouda Cheese" class="product-image">
-                <div class="product-name">Wegmans Mild Sliced Gouda Cheese</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> Deli</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/473466_PrimaryImage" alt="Stacy's Pita Chips, Simply Naked, Single Bags, 6 ct" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Stacy's Pita Chips, Simply Naked, Single Bags, 6 ct</div>
+            <div class="product-aisle">14A</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Fresh Bakery</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/29880_PrimaryImage" alt="Wegmans Organic Sourdough Loaf" class="product-image">
-                <div class="product-name">Wegmans Organic Sourdough Loaf</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> Fresh Bakery</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/956052_PrimaryImage" alt="Peanut butter to go" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Peanut butter to go</div>
+            <div class="product-aisle">15B</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Packaged Bread</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/216540_PrimaryImage?v=4.1" alt="Martin's Potato Bread, Sandwich" class="product-image">
-                <div class="product-name">Martin's Potato Bread, Sandwich</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> Packaged Bread</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/940663_PrimaryImage" alt="McCormick All Natural Pure Vanilla Extract, 4 fl. oz." class="product-image">
+            <div class="product-name"><span class="quantity">1</span> McCormick All Natural Pure Vanilla Extract, 4 fl. oz.</div>
+            <div class="product-aisle">16B</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Sauces & Condiments</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/903539_PrimaryImage" alt="Cobram Estate Olive Oil, Extra Virgin" class="product-image">
-                <div class="product-name">Cobram Estate Olive Oil, Extra Virgin 25.4 fl oz</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> 11B-R-13</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/21607_PrimaryImage?v=2.1" alt="Wegmans Organic Raspberry Lemonade" class="product-image">
+            <div class="product-name"><span class="quantity">2</span> Wegmans Organic Raspberry Lemonade</div>
+            <div class="product-aisle">17A</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Snacks & Candy</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/951396_PrimaryImage" alt="Pirates Booty Rice and Corn Puffs, Aged White Cheddar, Baked" class="product-image">
-                <div class="product-name">Pirates Booty Rice and Corn Puffs, Aged White Cheddar, Baked</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> 14A-R-3</div>
-            </div>
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/902918_PrimaryImage" alt="Oreo Sandwich Cookies, Lemon Flavor Creme, Family Size" class="product-image">
-                <div class="product-name">Oreo Sandwich Cookies, Lemon Flavor Creme, Family Size</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> 15A-L-2</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/934371_PrimaryImage" alt="Mixed chewy Valentine's Day candy 50ct" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Mixed chewy Valentine's Day candy 50ct</div>
+            <div class="product-aisle">Candy</div>
         </div>
-    </div>
-    
-    <div class="category">
-        <h2 class="category-title">Beverages</h2>
-        <div class="products">
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/21607_PrimaryImage" alt="Wegmans Organic Raspberry Lemonade" class="product-image">
-                <div class="product-name">Wegmans Organic Raspberry Lemonade</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> 17A-R-5</div>
-            </div>
-            <div class="product">
-                <img src="https://images.wegmans.com/is/image/wegmanscsprod/680698_PrimaryImage" alt="Diet Coke Soda, Mini" class="product-image">
-                <div class="product-name">Diet Coke Soda, Mini</div>
-                <div class="product-aisle"><span class="aisle-label">Aisle:</span> 18A-L-2</div>
-            </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/93980_PrimaryImage" alt="Gruyère cheese" class="product-image">
+            <div class="product-name"><span class="quantity">1lb</span> Gruyère cheese</div>
+            <div class="product-aisle">Cheese Shop</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/94427_PrimaryImage" alt="Wegmans Vitamin D Whole Milk" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Wegmans Vitamin D Whole Milk</div>
+            <div class="product-aisle">Dairy</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/55066_PrimaryImage" alt="Wegmans 1% Low Fat Milk" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Wegmans 1% Low Fat Milk</div>
+            <div class="product-aisle">Dairy</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/54416_PrimaryImage" alt="Wegmans Italian Classics Uncured Genoa Salami" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Wegmans Italian Classics Uncured Genoa Salami</div>
+            <div class="product-aisle">Deli</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/34674_PrimaryImage" alt="Sliced Gouda cheese" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Sliced Gouda cheese</div>
+            <div class="product-aisle">Deli</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/55683_PrimaryImage" alt="Full-size bagels" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Full-size bagels</div>
+            <div class="product-aisle">Fresh Bakery</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/55905_PrimaryImage?v=15.1" alt="Organic Sourdough round" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Organic Sourdough round</div>
+            <div class="product-aisle">Fresh Bakery</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/59522_PrimaryImage" alt="Bacon" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Bacon</div>
+            <div class="product-aisle">Meat Department</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/58110_PrimaryImage" alt="Apple slices" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Apple slices</div>
+            <div class="product-aisle">Produce</div>
+        </div>
+        <div class="product">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/56277_PrimaryImage" alt="4 Butter Potatoes" class="product-image">
+            <div class="product-name"><span class="quantity">4</span> Butter Potatoes</div>
+            <div class="product-aisle">Produce</div>
         </div>
     </div>
     </body>
