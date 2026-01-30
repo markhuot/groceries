@@ -58,8 +58,11 @@ Aisle information from Wegmans can appear in multiple formats:
 - **Spices:** Prefer McCormick brand
 
 ### Wegmans Website Navigation
-- Location is pre-set to Cherry Hill, NJ
-- Use ChromeDevTools MCP for browser automation
+- **Store Location Verification:** At the beginning of each session, confirm that the store location is set to "Cherry Hill" on wegmans.com
+- **Browser Profile Usage:** When using `agent-browser`, ALWAYS use the saved profile to preserve the Cherry Hill location setting:
+  - Command format: `agent-browser --profile .agent-profile open wegmans.com`
+  - This ensures the Cherry Hill, NJ location preference is already selected
+  - Sub-agents should also use this profile command
 - Product image URLs typically follow pattern: `https://images.wegmans.com/is/image/wegmanscsprod/{PRODUCT_ID}_PrimaryImage`
 - Search results show department information directly on product cards
 - Product detail dialogs may show additional aisle information
@@ -72,14 +75,27 @@ Aisle information from Wegmans can appear in multiple formats:
 ### Context Management
 - Use sub-agents (via the Task tool) for individual product searches to prevent token bloat
 - Each sub-agent should return structured data: `{product_name, image_url, aisle_info}`
-- Main agent should compile all results into final HTML output
+- **CRITICAL: NEVER batch HTML updates!** The main agent MUST update `web/index.html` immediately after EACH product lookup completes
 - **Important:** Wegmans limits concurrent traffic - process products sequentially (one at a time), not in parallel
 - Use TodoWrite tool to track progress through all product lookups
+- **Use agent-browser CLI:** The `agent-browser` CLI tool should be used for browser automation tasks
+  - Run `agent-browser --help` to see available commands
+  - Each sub-agent should use agent-browser for Wegmans product lookups
+
+### MANDATORY Workflow for Product Updates
+**YOU MUST FOLLOW THIS EXACT SEQUENCE - NO EXCEPTIONS:**
+1. Spawn sub-agent to look up ONE product
+2. Wait for sub-agent to return product data
+3. IMMEDIATELY update `web/index.html` with that product (do NOT wait to batch multiple products)
+4. Mark todo as complete
+5. Move to next product and repeat from step 1
+
+**NEVER collect all product data first and then update HTML. ALWAYS update HTML after EACH individual product lookup.**
 
 ### HTML Output Format
-The final grocery list should be saved to `/Users/markhuot/Sites/groceries/grocery-list.html`.
+The final grocery list should be saved to `/Users/markhuot/Sites/groceries/web/index.html`.
 
-**Important:** All updates should ALWAYS be made to `grocery-list.html`. This is the canonical grocery list file.
+**Important:** All updates should ALWAYS be made to `web/index.html`. This is the canonical grocery list file.
 
 The HTML file structure:
 - Products displayed in a responsive grid layout
@@ -100,9 +116,9 @@ The HTML file structure:
 ### Updating Products
 When user requests changes to existing products:
 1. Spawn new sub-agents to look up the updated products (same process as initial lookup)
-2. Spawn a separate sub-agent to update the `grocery-list.html` file with the new product information
+2. Spawn a separate sub-agent to update the `web/index.html` file with the new product information
 3. Remove entire category sections if all products in that category are removed
 
 **Important:** 
 - Both product lookups AND HTML updates should be performed in sub-agents to keep the main agent's context clean and prevent token bloat
-- Always update `grocery-list.html` - this is the only grocery list file that should exist
+- Always update `web/index.html` - this is the only grocery list file that should exist
