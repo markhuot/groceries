@@ -108,6 +108,21 @@ The HTML file structure:
 - Print-friendly styling
 - Clean, modern design
 
+**Check-off state (important when adding or editing products):**
+Every `<div class="product">` carries a `data-uid` attribute holding a UUID. The
+page stores the set of checked UUIDs in `localStorage` under
+`groceries.checked.v1`, so a half-finished list survives a reload mid-shop.
+
+- When adding a product, generate a fresh UUID for it:
+  `node -e 'console.log(require("crypto").randomUUID())'`
+  and write it as `<div class="product" data-uid="...">`.
+- Never reuse or renumber an existing card's UUID — that transfers someone's
+  checked state to a different item.
+- Removing a product is safe. The page prunes stored UUIDs that no longer match
+  a card on the next save.
+- A card that ships without `data-uid` still works: the script falls back to a
+  hash of the product name. Prefer a real UUID so a renamed item keeps its state.
+
 **Quantity Format:**
 - Quantity can represent number of items (e.g., "1", "2", "4") or weight (e.g., "1lb", "2lbs")
 - Format: "[Quantity/Weight] [Product Name]"
@@ -122,3 +137,72 @@ When user requests changes to existing products:
 **Important:** 
 - Both product lookups AND HTML updates should be performed in sub-agents to keep the main agent's context clean and prevent token bloat
 - Always update `web/index.html` - this is the only grocery list file that should exist
+
+## Deployment
+
+The grocery list is hosted on Vercel as a static site. No build step, no framework —
+`web/index.html` is served directly at the root.
+
+**Project:** `mark-huots-projects/groceries`
+**Production URL:** https://groceries-five-snowy.vercel.app
+**Dashboard:** https://vercel.com/mark-huots-projects/groceries
+
+### One-time setup (new machine)
+
+```sh
+bun add -g vercel     # or: npm i -g vercel
+vercel login          # interactive; use the account that owns mark-huots-projects
+vercel link --yes --scope mark-huots-projects --project groceries
+```
+
+`vercel link` writes `.vercel/project.json` and pulls a `.env.local`. Both are gitignored.
+
+### Deploying
+
+```sh
+vercel deploy --cwd /Users/markhuot/Sites/groceries         # preview URL, safe for checking a change
+vercel deploy --prod --cwd /Users/markhuot/Sites/groceries  # publishes to the production URL above
+```
+
+Deploy after updating `web/index.html`, not before — the CLI uploads the working
+directory as-is, so uncommitted edits ship.
+
+**Always pass `--cwd`.** Vercel picks its project from the working directory, and
+`web/` looks like a perfectly good project root to it. Deploying from inside
+`web/` — easy to end up in after starting a local server there — silently creates
+a *second*, unlinked Vercel project named `web` and ships the list to a URL
+nobody is watching. `--cwd` pins the target to the linked `groceries` project no
+matter where the shell happens to be sitting.
+
+Check `Deploying <name>` in the CLI output before trusting a deploy: it must say
+`groceries`.
+
+### Verifying a deploy
+
+Deployment Protection is off, so the production URL is publicly readable — no Vercel
+login, which is the point when you are checking the list on your phone in the store.
+
+```sh
+curl -s https://groceries-five-snowy.vercel.app | grep '<title>'
+```
+
+Preview deployments are public too. If that ever needs to change, it is
+Settings → Deployment Protection in the dashboard.
+
+### Config files
+
+- **`vercel.json`** — sets `outputDirectory` to `web` so `web/index.html` serves at `/`.
+  `framework` is `null`; there is nothing to build.
+- **`.vercelignore`** — excludes `.agent-profile` (the saved Chrome profile,
+  ~229MB) plus editor and OS cruft. Without it every deploy uploads the whole
+  browser profile. Leave it in place.
+
+### Known gaps
+
+- **No git-push deploys.** `vercel git connect` fails because the GitHub app is not
+  authorized on this Vercel account. Connect it from the dashboard under
+  Settings → Git if you want pushes to `main` to deploy automatically. Until then,
+  deploys are CLI-only.
+- **An older deployment exists** under a second Vercel account
+  (`mark-5079s-projects`) at the URL from the original manual deploy. It is
+  orphaned — nothing here points at it.
