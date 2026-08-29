@@ -96,7 +96,7 @@
             padding: 15px;
             border: 1px solid #e0e0e0;
             border-radius: 6px;
-            background: #fafafa;
+            background: #fff;
             transition: box-shadow 0.2s;
             page-break-inside: avoid;
             break-inside: avoid;
@@ -111,8 +111,6 @@
             height: 200px;
             object-fit: contain;
             margin-bottom: 15px;
-            background: white;
-            border-radius: 4px;
             padding: 10px;
         }
         
@@ -127,16 +125,23 @@
         
         .product-name .quantity {
             color: #d62828;
-            font-weight: 600;
+            font-weight: 700;
         }
         
         .product-aisle {
-            color: #d62828;
-            font-size: 1.1rem;
-            font-weight: 600;
-            margin-top: auto;
-            padding-top: 10px;
-            border-top: 1px solid #e0e0e0;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: #d62828;
+            color: #fff;
+            font-size: 1.05rem;
+            font-weight: 700;
+            line-height: 1;
+            padding: 8px 12px;
+            border-radius: 5px 0 10px 0;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.18);
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
         }
         
         .product-notes {
@@ -265,8 +270,9 @@
                 display: block;
             }
             .product-aisle {
-                font-size: 1.75rem;
-                padding-top: 6px;
+                font-size: 1.25rem;
+                padding: 6px 10px;
+                box-shadow: none;
                 display: block;
             }
             .product-notes {
@@ -318,6 +324,12 @@
             <img src="https://images.wegmans.com/is/image/wegmanscsprod/48025_PrimaryImage" alt="Wegmans Garlic Parmesan Pretzel Pieces - 10 ounce" class="product-image">
             <div class="product-name"><span class="quantity">1</span> Wegmans Garlic Parmesan Pretzel Pieces - 10 ounce</div>
             <div class="product-aisle">13A</div>
+        </div>
+        <div class="product" data-uid="386efaf3-27ec-411d-891a-6b2b5ffb21cc">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/40963_PrimaryImage" alt="Wegmans Organic Creamy p.b. Peanut Butter Spread, FAMILY PACK" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Wegmans Organic Creamy p.b. Peanut Butter Spread, FAMILY PACK</div>
+            <div class="product-aisle">13B</div>
+            <div class="product-notes">Twin pack, 2 x 40 oz</div>
         </div>
         <div class="product" data-uid="58765239-ce6c-4b6a-b8c5-2d46e155abc6">
             <img src="https://images.wegmans.com/is/image/wegmanscsprod/171285_PrimaryImage" alt="Tostitos Chunky Salsa, Medium" class="product-image">
@@ -407,6 +419,12 @@
             <div class="product-aisle">Dairy</div>
             <div class="product-notes">8 oz packaged blocks - 3 gets you 24 oz</div>
         </div>
+        <div class="product" data-uid="bfd909d8-5171-4564-a81d-5390a23bdccc">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/40979_PrimaryImage" alt="Wegmans Parmesan Grated Cheese, 8 oz" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Wegmans Parmesan Grated Cheese, 8 oz</div>
+            <div class="product-aisle">Dairy</div>
+            <div class="product-notes">Red-lid shaker canister</div>
+        </div>
         <div class="product" data-uid="06b3609c-3dce-4f13-ac9b-1882dc3237db">
             <img src="https://images.wegmans.com/is/image/wegmanscsprod/887720_PrimaryImage" alt="Wegmans Sharp White Cheddar Cheese" class="product-image">
             <div class="product-name"><span class="quantity">1/2lb</span> Wegmans Sharp White Cheddar Cheese</div>
@@ -424,6 +442,11 @@
             <div class="product-aisle">Fresh Bakery</div>
             <div class="product-notes">17 oz round loaf</div>
         </div>
+        <div class="product" data-uid="3b90150a-1e39-459a-9446-43dc9288a237">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/216540_PrimaryImage" alt="Martin&#x27;s Potato Bread, Sandwich (18 oz)" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Martin&#x27;s Potato Bread, Sandwich (18 oz)</div>
+            <div class="product-aisle">Fresh Bakery</div>
+        </div>
         <div class="product" data-uid="b0089e99-8f59-41d7-9e3b-386fad1f013a">
             <img src="https://images.wegmans.com/is/image/wegmanscsprod/62351_PrimaryImage" alt="Wegmans Shredded Mozzarella Cheese, Pizza Topping" class="product-image">
             <div class="product-name"><span class="quantity">1</span> Wegmans Shredded Mozzarella Cheese, Pizza Topping</div>
@@ -435,6 +458,12 @@
             <div class="product-name"><span class="quantity">1</span> Wegmans Pizza Sauce</div>
             <div class="product-aisle">Prepared Foods</div>
             <div class="product-notes">Fresh tub from the pizza shop, ~1 lb</div>
+        </div>
+        <div class="product" data-uid="b0e9e671-20cb-4b3f-be88-7ded3ae079c0">
+            <img src="https://images.wegmans.com/is/image/wegmanscsprod/176308_PrimaryImage" alt="Avocado" class="product-image">
+            <div class="product-name"><span class="quantity">1</span> Avocado</div>
+            <div class="product-aisle">Produce</div>
+            <div class="product-notes">Pick a ripe one - sold by the each</div>
         </div>
         <div class="product" data-uid="3682f9e4-846c-4573-b860-ede793bbdaf6">
             <img src="https://images.wegmans.com/is/image/wegmanscsprod/92685_PrimaryImage" alt="Bananas, Sold by the Each" class="product-image">

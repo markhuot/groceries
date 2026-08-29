@@ -52,10 +52,78 @@ Aisle information from Wegmans can appear in multiple formats:
 ## Technical Notes
 
 ### Product Preferences
+
+Standing choices. When one of these items comes up, use the listed product rather
+than re-deciding. Sizes are the ones that worked at Cherry Hill.
+
+**General**
 - **Mayonnaise:** Prefer jar packaging over squeeze bottles
 - **Salami:** Prefer "Wegmans Italian Classics Uncured Genoa Salami"
 - **Raspberry Lemonade:** Prefer "Raspberry Lemonade" not "Lemonade with Raspberry"
 - **Spices:** Prefer McCormick brand
+
+**Cheese**
+- **Pizza cheese:** Wegmans Shredded Mozzarella Cheese, Pizza Topping — the Prepared
+  Foods pizza-shop version sold by weight, NOT the 8 oz Dairy-case bag (33405)
+- **Gouda:** Packaged blocks only, never deli cut-to-order. Cabot Creamery Natural
+  Gouda, 8 oz — buy multiples to reach the target weight
+- **Monterey Jack:** Cabot Creamery, 8 oz block
+- **Fontina:** BelGioioso, Cheese Shop wedge (sold by weight, ~0.5 lb)
+- **Sliced cheddar:** Deli counter — Wegmans Sharp White Cheddar, sliced to order
+- **Shredded Mexican:** Wegmans Mexican Fancy Shredded, 8 oz bag
+- **Velveeta:** Smallest loaf carried (1 lb)
+
+**Dairy**
+- **Milk:** Wegmans store brand gallons — Vitamin D Whole and 1% Low Fat
+- **Greek yogurt:** Plain, Wegmans 0% Nonfat, 4 PACK cups
+- **Butter:** Wegmans Salted Sweet Cream Butter Sticks
+
+**Bakery**
+- **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
+- **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf
+
+**Snacks**
+- **Cape Cod chips:** Individually wrapped multipack (Original, 10 ct), NOT the
+  single large bag
+- **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
+- **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
+
+**Pantry & baking**
+- **Olive oil:** Wegmans 100% California Extra Virgin, 33.8 fl. oz.
+- **Vanilla extract:** McCormick All Natural Pure, 4 fl. oz.
+- **Chocolate chips:** Toll House (Nestle) Semi-Sweet Mini, 10 oz — not store brand
+- **Honey:** Squeeze bottle format — Wegmans Near Our Stores Wild & Raw, 12 oz
+- **Pizza sauce:** Wegmans Pizza Sauce — the Prepared Foods fresh tub sold by weight,
+  NOT the jarred aisle 11B versions (Smooth, Amore, Organic)
+- **Chipotle salsa:** Wegmans Roasted Chipotle Salsa
+- **Chunky salsa:** Tostitos Chunky Salsa, Medium
+- **Aluminum foil:** Largest store-brand roll (Wegmans, 200 sq. ft.)
+
+**Frozen**
+- **Battered fish:** Gorton's Beer Battered Fish Fillets, 18.2 oz
+- **Mixed berries:** Wegmans Frozen Mixed Berries, FAMILY PACK
+- **Acai:** Wegmans Organic Frozen Acai Chunks
+
+**Produce**
+- **Bananas:** Sold by the each, bought by the bunch
+- **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
+
+**Beverages**
+- **Diet Coke:** 10 pack of mini cans (10 x 7.5 fl. oz.)
+
+### Known Cherry Hill Stock Limits
+
+Verified constraints — do not waste searches rediscovering these:
+- No pre-sliced cheddar SKU exists. Only Pre-Sliced White/Yellow American are
+  packaged; cheddar must come from the deli counter.
+- Packaged gouda blocks top out at 8 oz. Anything larger is deli cut-to-order.
+- There is no "Wegmans Select" olive oil line. Searches for it return Lucini
+  Premium Select. The California-style store brand is "Wegmans 100% California
+  Extra Virgin Olive Oil."
+- Velveeta's smallest loaf is 1 lb; no 8 oz.
+- Vanilla extract: 4 oz is the largest McCormick/Wegmans size. The only 8 oz is
+  Nielsen-Massey at $34.99.
+- Only one Wegmans-brand squeeze-bottle honey is stocked.
 
 ### Wegmans Website Navigation
 - **Store Location Verification:** At the beginning of each session, confirm that the store location is set to "Cherry Hill" on wegmans.com
