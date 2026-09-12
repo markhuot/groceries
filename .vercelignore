@@ -1,0 +1,10 @@
+# The saved Chrome profile used by agent-browser (~229MB). Never ship it.
+.agent-profile
+
+# Local editor / OS cruft
+.idea
+.DS_Store
+**/.DS_Store
+
+# Repo docs — not part of the deployed site
+AGENTS.md

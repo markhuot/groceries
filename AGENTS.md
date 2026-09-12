@@ -65,8 +65,6 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **Cheese**
 - **Pizza cheese:** Wegmans Shredded Mozzarella Cheese, Pizza Topping — the Prepared
   Foods pizza-shop version sold by weight, NOT the 8 oz Dairy-case bag (33405)
-- **Gouda:** Packaged blocks only, never deli cut-to-order. Cabot Creamery Natural
-  Gouda, 8 oz — buy multiples to reach the target weight
 - **Monterey Jack:** Cabot Creamery, 8 oz block
 - **Fontina:** BelGioioso, Cheese Shop wedge (sold by weight, ~0.5 lb)
 - **Sliced cheddar:** Deli counter — Wegmans Sharp White Cheddar, sliced to order
@@ -87,6 +85,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   single large bag
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
+- **Oreos:** Never Thins. Always the standard-thickness cookie, whatever the
+  flavor. Pick the full-size even when only the Thins show as in stock — the
+  standard version is worth a look on the shelf rather than an automatic
+  substitution.
 
 **Pantry & baking**
 - **Olive oil:** Wegmans 100% California Extra Virgin, 33.8 fl. oz.
@@ -98,6 +100,12 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Chipotle salsa:** Wegmans Roasted Chipotle Salsa
 - **Chunky salsa:** Tostitos Chunky Salsa, Medium
 - **Aluminum foil:** Largest store-brand roll (Wegmans, 200 sq. ft.)
+
+**Meat**
+- **Chicken breast:** Individually wrapped beats a bulk family pack — portions
+  thaw one at a time. Wegmans Chicken Breast Cutlets, Perfect Portion, 8 Pack,
+  FAMILY PACK (8 x 6 oz, id 51129). Note these are cutlets; Cherry Hill carries
+  no individually wrapped WHOLE breast, so the tradeoff is cut vs. packaging.
 
 **Frozen**
 - **Battered fish:** Gorton's Beer Battered Fish Fillets, 18.2 oz
