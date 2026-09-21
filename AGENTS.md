@@ -132,6 +132,14 @@ Verified constraints — do not waste searches rediscovering these:
 - Vanilla extract: 4 oz is the largest McCormick/Wegmans size. The only 8 oz is
   Nielsen-Massey at $34.99.
 - Only one Wegmans-brand squeeze-bottle honey is stocked.
+- No full "French bread" loaf in Fresh Bakery. Everything there is a baguette
+  form (French Baguette 12 oz, Sliced French Baguette, Demi, Multigrain Demi).
+  The only items literally named "French Bread" are packaged or frozen. A
+  request for French bread means the Wegmans French Baguette.
+- Cookie Crisp comes in one box size, 10.6 oz.
+- Plain single-serve hummus cups come in exactly two packs: Classic Original
+  12 ct (33152) and Organic Original 4 ct (59686). Everything between is a
+  flavored variety.
 
 ### Wegmans Website Navigation
 - **Store Location Verification:** At the beginning of each session, confirm that the store location is set to "Cherry Hill" on wegmans.com
@@ -139,6 +147,17 @@ Verified constraints — do not waste searches rediscovering these:
   - Command format: `agent-browser --profile .agent-profile open wegmans.com`
   - This ensures the Cherry Hill, NJ location preference is already selected
   - Sub-agents should also use this profile command
+- **Search URL:** use `https://www.wegmans.com/shop/search?query=<url-encoded+terms>`.
+  The older `https://www.wegmans.com/search?q=...` form is dead and returns
+  "This page is no longer available" — an error page that is easy to mistake for
+  a product that isn't carried.
+- **"May not be available" badge:** ignore it. It renders on most listings while
+  signed out, so it says nothing about Cherry Hill stock. The aisle code shown
+  alongside it IS store-specific and trustworthy.
+- **`--profile` on a warm daemon:** `agent-browser` prints
+  `⚠ --profile ignored: daemon already running` and keeps the existing session.
+  Harmless as long as the page header still reads "In Store at Cherry Hill" —
+  check that before trusting any aisle data.
 - Product image URLs typically follow pattern: `https://images.wegmans.com/is/image/wegmanscsprod/{PRODUCT_ID}_PrimaryImage`
 - Search results show department information directly on product cards
 - Product detail dialogs may show additional aisle information
