@@ -85,6 +85,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   single large bag
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
+- **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
+  cocoa spread (4 pack, 58219, aisle 15A). Not Jif To Go cups.
 - **Oreos:** Never Thins. Always the standard-thickness cookie, whatever the
   flavor. Pick the full-size even when only the Thins show as in stock — the
   standard version is worth a look on the shelf rather than an automatic
@@ -137,6 +139,8 @@ Verified constraints — do not waste searches rediscovering these:
   The only items literally named "French Bread" are packaged or frozen. A
   request for French bread means the Wegmans French Baguette.
 - Cookie Crisp comes in one box size, 10.6 oz.
+- Core Power has no 4 pack. The only multipack is a 12 x 14 fl oz case
+  (26g Chocolate 769635, aisle 03B); singles sit separately in 05B.
 - Plain single-serve hummus cups come in exactly two packs: Classic Original
   12 ct (33152) and Organic Original 4 ct (59686). Everything between is a
   flavored variety.
