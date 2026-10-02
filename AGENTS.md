@@ -141,6 +141,12 @@ Verified constraints — do not waste searches rediscovering these:
 - Cookie Crisp comes in one box size, 10.6 oz.
 - Core Power has no 4 pack. The only multipack is a 12 x 14 fl oz case
   (26g Chocolate 769635, aisle 03B); singles sit separately in 05B.
+- Wegmans makes no zipper sandwich bag. The store brand is Press & Close Top
+  Sandwich Storage Bags (90 ct, 53353, aisle 19A); Ziploc sits alongside. A
+  request for Wegmans zipper sandwich bags means the Press & Close ones.
+- "Prepared food" corn bread is the in-store Wegmans Corn Bread in Fresh Bakery
+  (Large 17 oz 55708, Small 3 oz 55710). Nothing cornbread-like is listed under
+  Prepared Foods.
 - Plain single-serve hummus cups come in exactly two packs: Classic Original
   12 ct (33152) and Organic Original 4 ct (59686). Everything between is a
   flavored variety.
