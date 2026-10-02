@@ -20,7 +20,8 @@ Each product search should be performed in a **sub-agent** to keep the global co
 **Recommended approach:**
 1. Main agent coordinates the overall grocery list creation
 2. For each product, spawn a sub-agent to:
-   - Open a new tab per-sub-agent and make sure you are only interacting with your specific tab
+   - Drive the integrated browser (see Context Management). There is one tab per
+     session, so sub-agents share it and must run one at a time
    - Search Wegmans website for the specific product
    - Extract product image URL
    - Extract aisle/department information
@@ -152,11 +153,16 @@ Verified constraints — do not waste searches rediscovering these:
   flavored variety.
 
 ### Wegmans Website Navigation
-- **Store Location Verification:** At the beginning of each session, confirm that the store location is set to "Cherry Hill" on wegmans.com
-- **Browser Profile Usage:** When using `agent-browser`, ALWAYS use the saved profile to preserve the Cherry Hill location setting:
-  - Command format: `agent-browser --profile .agent-profile open wegmans.com`
-  - This ensures the Cherry Hill, NJ location preference is already selected
-  - Sub-agents should also use this profile command
+- **Store Location Verification:** At the beginning of each session, confirm that the
+  page header reads "In Store at Cherry Hill" before trusting any aisle data. Aisle
+  codes are store-specific, and the wrong store returns plausible-looking wrong ones.
+  - Quick check: `browser_eval` with
+    `document.body.innerText.match(/In Store\s+at\s+(\S[^\n]*)/)?.[1]`
+  - The integrated browser keeps its cookies between sessions, so Cherry Hill
+    normally sticks. If it shows another store (it once defaulted to Harrison, NY),
+    click the store name in the header, type `Cherry Hill, NJ` into "Enter City or
+    Zip", and press Select on the Cherry Hill (2100 Route 70 West) row. Reload and
+    re-check the header.
 - **Search URL:** use `https://www.wegmans.com/shop/search?query=<url-encoded+terms>`.
   The older `https://www.wegmans.com/search?q=...` form is dead and returns
   "This page is no longer available" — an error page that is easy to mistake for
@@ -164,10 +170,6 @@ Verified constraints — do not waste searches rediscovering these:
 - **"May not be available" badge:** ignore it. It renders on most listings while
   signed out, so it says nothing about Cherry Hill stock. The aisle code shown
   alongside it IS store-specific and trustworthy.
-- **`--profile` on a warm daemon:** `agent-browser` prints
-  `⚠ --profile ignored: daemon already running` and keeps the existing session.
-  Harmless as long as the page header still reads "In Store at Cherry Hill" —
-  check that before trusting any aisle data.
 - Product image URLs typically follow pattern: `https://images.wegmans.com/is/image/wegmanscsprod/{PRODUCT_ID}_PrimaryImage`
 - Search results show department information directly on product cards
 - Product detail dialogs may show additional aisle information
@@ -183,9 +185,16 @@ Verified constraints — do not waste searches rediscovering these:
 - **CRITICAL: NEVER batch HTML updates!** The main agent MUST update `web/index.html` immediately after EACH product lookup completes
 - **Important:** Wegmans limits concurrent traffic - process products sequentially (one at a time), not in parallel
 - Use TodoWrite tool to track progress through all product lookups
-- **Use agent-browser CLI:** The `agent-browser` CLI tool should be used for browser automation tasks
-  - Run `agent-browser --help` to see available commands
-  - Each sub-agent should use agent-browser for Wegmans product lookups
+- **Use the integrated browser:** Wegmans lookups go through the session's built-in
+  browser tools (`browser_open`, `browser_content`, `browser_eval`, `browser_click`,
+  `browser_type`, `browser_screenshot`), not the `agent-browser` CLI. Do not use
+  `agent-browser` or its `.agent-profile` anymore.
+  - `browser_open` the search URL, then pull names, ids, image URLs, and aisle
+    codes with `browser_eval` or a scoped `browser_content` selector rather than
+    dumping the whole page into context
+  - The human can watch this tab live, so it doubles as a record of what was checked
+  - One tab per session: sub-agents share it, which is one more reason lookups
+    run sequentially
 
 ### MANDATORY Workflow for Product Updates
 **YOU MUST FOLLOW THIS EXACT SEQUENCE - NO EXCEPTIONS:**
@@ -298,9 +307,10 @@ Settings → Deployment Protection in the dashboard.
 
 - **`vercel.json`** — sets `outputDirectory` to `web` so `web/index.html` serves at `/`.
   `framework` is `null`; there is nothing to build.
-- **`.vercelignore`** — excludes `.agent-profile` (the saved Chrome profile,
-  ~229MB) plus editor and OS cruft. Without it every deploy uploads the whole
-  browser profile. Leave it in place.
+- **`.vercelignore`** — excludes `.agent-profile` (the old `agent-browser` Chrome
+  profile, ~229MB, no longer used but may still sit in the main checkout) plus
+  editor and OS cruft. Without it a deploy would upload that whole profile. Leave
+  it in place.
 
 ### Known gaps
 
