@@ -156,8 +156,12 @@ Verified constraints — do not waste searches rediscovering these:
 - **Store Location Verification:** At the beginning of each session, confirm that the
   page header reads "In Store at Cherry Hill" before trusting any aisle data. Aisle
   codes are store-specific, and the wrong store returns plausible-looking wrong ones.
-  - Quick check: `browser_eval` with
-    `document.body.innerText.match(/In Store\s+at\s+(\S[^\n]*)/)?.[1]`
+  - Quick check, which waits out the page render (`browser_open` returns before
+    `document.body` exists, so a bare `document.body.innerText` can throw):
+    ```js
+    (async () => { for (let i = 0; i < 20; i++) { const m = document.body?.innerText.match(/In Store\s+at\s+(\S[^\n]*)/); if (m) return m[1]; await new Promise(r => setTimeout(r, 500)); } return null; })()
+    ```
+    The same wait applies to any `browser_eval` that reads search results.
   - The integrated browser keeps its cookies between sessions, so Cherry Hill
     normally sticks. If it shows another store (it once defaulted to Harrison, NY),
     click the store name in the header, type `Cherry Hill, NJ` into "Enter City or
