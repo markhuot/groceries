@@ -153,18 +153,25 @@ Verified constraints — do not waste searches rediscovering these:
   flavored variety.
 
 ### Wegmans Website Navigation
-- **Store Location Verification:** At the beginning of each session, confirm that the
-  page header reads "In Store at Cherry Hill" before trusting any aisle data. Aisle
-  codes are store-specific, and the wrong store returns plausible-looking wrong ones.
-  - Quick check, which waits out the page render (`browser_open` returns before
-    `document.body` exists, so a bare `document.body.innerText` can throw):
+- **Store Location Verification:** At the beginning of each session, confirm the
+  selected store is Cherry Hill before trusting any aisle data. Aisle codes are
+  store-specific, and the wrong store returns plausible-looking wrong ones.
+  - The header's store picker is two `button.selector-button[aria-haspopup="dialog"]`
+    elements: a fulfillment mode ("In Store", "Pickup" or "Delivery") and the store
+    name. Read the buttons, not the rendered text: at narrow viewports the picker
+    drops out of `innerText`, so matching "In Store at …" returns nothing even when
+    the store is right.
+  - Quick check with `browser_eval`. It should return `"Cherry Hill"`, and it waits
+    out the page render because `browser_open` returns before the header exists:
     ```js
-    (async () => { for (let i = 0; i < 20; i++) { const m = document.body?.innerText.match(/In Store\s+at\s+(\S[^\n]*)/); if (m) return m[1]; await new Promise(r => setTimeout(r, 500)); } return null; })()
+    (async () => { for (let i = 0; i < 20; i++) { const s = [...document.querySelectorAll('button.selector-button[aria-haspopup="dialog"]')].map(b => b.textContent.trim()).find(t => t && !/^(In Store|Pickup|Delivery)$/i.test(t)); if (s) return s; await new Promise(r => setTimeout(r, 500)); } return null; })()
     ```
-    The same wait applies to any `browser_eval` that reads search results.
+    `null` means the header never rendered, not that the store is wrong. Reload and
+    run it again before changing anything. The same wait applies to any
+    `browser_eval` that reads search results.
   - The integrated browser keeps its cookies between sessions, so Cherry Hill
     normally sticks. If it shows another store (it once defaulted to Harrison, NY),
-    click the store name in the header, type `Cherry Hill, NJ` into "Enter City or
+    click the store-name button in the header, type `Cherry Hill, NJ` into "Enter City or
     Zip", and press Select on the Cherry Hill (2100 Route 70 West) row. Reload and
     re-check the header.
 - **Search URL:** use `https://www.wegmans.com/shop/search?query=<url-encoded+terms>`.
@@ -199,6 +206,9 @@ Verified constraints — do not waste searches rediscovering these:
   - The human can watch this tab live, so it doubles as a record of what was checked
   - One tab per session: sub-agents share it, which is one more reason lookups
     run sequentially
+  - If a sub-agent turns out not to have the `browser_*` tools, the main agent
+    does that lookup itself in the same tab. Keep the extraction just as narrow
+    so the main context stays small
 
 ### MANDATORY Workflow for Product Updates
 **YOU MUST FOLLOW THIS EXACT SEQUENCE - NO EXCEPTIONS:**
