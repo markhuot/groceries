@@ -29,4 +29,7 @@ Expect `x-vercel-cache: MISS` and `age: 0` on the first request after a purge.
 
 ## Committing
 
-Deploying is automatic. Committing is not — ask first, every time.
+Committing is automatic too. Work happens in a per-ticket git worktree, so commits
+are cheap and stay off `main` until the ticket lands. Commit each change to the
+worktree's branch as you go, in logical steps with clear messages. Do not ask
+first. Leave merging and pushing to the ticket's completion run.

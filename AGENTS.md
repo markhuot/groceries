@@ -20,8 +20,8 @@ Each product search should be performed in a **sub-agent** to keep the global co
 **Recommended approach:**
 1. Main agent coordinates the overall grocery list creation
 2. For each product, spawn a sub-agent to:
-   - Drive the integrated browser (see Context Management). There is one tab per
-     session, so sub-agents share it and must run one at a time
+   - Drive the integrated browser (see Context Management) in its own tab, so
+     several lookups can run at once
    - Search Wegmans website for the specific product
    - Extract product image URL
    - Extract aisle/department information
@@ -194,7 +194,9 @@ Verified constraints — do not waste searches rediscovering these:
 - Use sub-agents (via the Task tool) for individual product searches to prevent token bloat
 - Each sub-agent should return structured data: `{product_name, image_url, aisle_info}`
 - **CRITICAL: NEVER batch HTML updates!** The main agent MUST update `web/index.html` immediately after EACH product lookup completes
-- **Important:** Wegmans limits concurrent traffic - process products sequentially (one at a time), not in parallel
+- **Run lookups concurrently:** spawn one sub-agent per product in a single
+  message, each in its own browser tab. Wegmans limits concurrent traffic, so keep
+  it to a handful of tabs at once (a few at a time is fine) rather than dozens
 - Use TodoWrite tool to track progress through all product lookups
 - **Use the integrated browser:** Wegmans lookups go through the session's built-in
   browser tools (`browser_open`, `browser_content`, `browser_eval`, `browser_click`,
@@ -204,21 +206,23 @@ Verified constraints — do not waste searches rediscovering these:
     codes with `browser_eval` or a scoped `browser_content` selector rather than
     dumping the whole page into context
   - The human can watch this tab live, so it doubles as a record of what was checked
-  - One tab per session: sub-agents share it, which is one more reason lookups
-    run sequentially
+  - One tab per sub-agent: each opens its own with `browser_open` and
+    `new_tab: true`, passes that tab number on every later browser call, never
+    touches another tab, and closes its tab with `browser_close_tab` when done.
+    Without an explicit `tab` the tools act on the lowest open tab, so parallel
+    agents would steer each other's page
   - If a sub-agent turns out not to have the `browser_*` tools, the main agent
-    does that lookup itself in the same tab. Keep the extraction just as narrow
+    does that lookup itself in its own tab. Keep the extraction just as narrow
     so the main context stays small
 
 ### MANDATORY Workflow for Product Updates
 **YOU MUST FOLLOW THIS EXACT SEQUENCE - NO EXCEPTIONS:**
-1. Spawn sub-agent to look up ONE product
-2. Wait for sub-agent to return product data
-3. IMMEDIATELY update `web/index.html` with that product (do NOT wait to batch multiple products)
-4. Mark todo as complete
-5. Move to next product and repeat from step 1
+1. Spawn one sub-agent per product, all at once, each in its own tab
+2. As EACH sub-agent returns, IMMEDIATELY update `web/index.html` with that product (do NOT wait for the others)
+3. Mark that todo as complete
+4. Repeat step 2 as the remaining sub-agents finish
 
-**NEVER collect all product data first and then update HTML. ALWAYS update HTML after EACH individual product lookup.**
+**NEVER wait for all lookups and then update HTML in one pass. ALWAYS update HTML as each individual lookup returns.**
 
 ### HTML Output Format
 The final grocery list should be saved to `/Users/markhuot/Sites/groceries/web/index.html`.
@@ -303,6 +307,14 @@ nobody is watching. `--cwd` pins the target to the linked `groceries` project no
 matter where the shell happens to be sitting.
 
 Check `Deploying <name>` in the CLI output before trusting a deploy: it must say
+`groceries`.
+
+**Deploying from a worktree:** point `--cwd` at the worktree you edited, not the
+main checkout. The main checkout doesn't have your edits yet, so deploying it
+ships the old list. A fresh worktree has no `.vercel/` link either (it's
+gitignored), so copy it in first:
+`mkdir -p .vercel && cp /Users/markhuot/Sites/groceries/.vercel/project.json .vercel/`.
+Without the link the CLI tries to set up a new project instead of deploying to
 `groceries`.
 
 ### Verifying a deploy
