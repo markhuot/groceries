@@ -305,6 +305,14 @@ matter where the shell happens to be sitting.
 Check `Deploying <name>` in the CLI output before trusting a deploy: it must say
 `groceries`.
 
+**Deploying from a worktree:** point `--cwd` at the worktree you edited, not the
+main checkout. The main checkout doesn't have your edits yet, so deploying it
+ships the old list. A fresh worktree has no `.vercel/` link either (it's
+gitignored), so copy it in first:
+`mkdir -p .vercel && cp /Users/markhuot/Sites/groceries/.vercel/project.json .vercel/`.
+Without the link the CLI tries to set up a new project instead of deploying to
+`groceries`.
+
 ### Verifying a deploy
 
 Deployment Protection is off, so the production URL is publicly readable — no Vercel
