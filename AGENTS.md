@@ -150,7 +150,12 @@ Verified constraints — do not waste searches rediscovering these:
   Prepared Foods.
 - Plain single-serve hummus cups come in exactly two packs: Classic Original
   12 ct (33152) and Organic Original 4 ct (59686). Everything between is a
-  flavored variety.
+  flavored variety. Roasted garlic single-serve exists: Wegmans Roasted Garlic
+  Hummus, 4 Mini Packs (63285, Dairy); the Organic version is 62286 (aisle 1A).
+- No "garlic Parmesan" finishing butter. The closest is Wegmans Garlic Cheese
+  Finishing Butter (55725, Dairy 1).
+- Deli-counter Gouda: Wegmans Classic Dutch Style Mild Gouda (604589, by the lb).
+  The packaged sliced Gouda (34674) is an 8 oz pack, not the counter item.
 
 ### Wegmans Website Navigation
 - **Store Location Verification:** At the beginning of each session, confirm the
