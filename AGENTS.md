@@ -76,6 +76,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Milk:** Wegmans store brand gallons — Vitamin D Whole and 1% Low Fat
 - **Greek yogurt:** Plain, Wegmans 0% Nonfat, 4 PACK cups
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
+- **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
+  container) — not the brown Garlic Cheese one
 
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
@@ -152,8 +154,11 @@ Verified constraints — do not waste searches rediscovering these:
   12 ct (33152) and Organic Original 4 ct (59686). Everything between is a
   flavored variety. Roasted garlic single-serve exists: Wegmans Roasted Garlic
   Hummus, 4 Mini Packs (63285, Dairy); the Organic version is 62286 (aisle 1A).
-- No "garlic Parmesan" finishing butter. The closest is Wegmans Garlic Cheese
-  Finishing Butter (55725, Dairy 1).
+- No "garlic Parmesan" finishing butter. A request for garlic finishing butter in
+  a green container means Wegmans Organic Garlic & Parsley (44329); the brown
+  Garlic Cheese one is 55725.
+- Core Power chocolate singles: 26g (769634, 05B) is the standard one; the 42g
+  High Protein is a separate item (693242).
 - Deli-counter Gouda: Wegmans Classic Dutch Style Mild Gouda (604589, by the lb).
   The packaged sliced Gouda (34674) is an 8 oz pack, not the counter item.
 
