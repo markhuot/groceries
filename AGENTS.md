@@ -84,8 +84,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf
 
 **Snacks**
-- **Cape Cod chips:** Individually wrapped multipack (Original, 10 ct), NOT the
-  single large bag
+- **Cape Cod chips:** Individually wrapped multipack, NOT the single large bag.
+  Take the biggest count: Variety Pack, 20 ct (899649; Sea Salt & Vinegar,
+  Original, Sweet Mesquite BBQ). Original-only tops out at 10 ct (899658).
+  Stacy's pita (6 ct) and Wegmans potato chips (18 ct) have no bigger pack.
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
@@ -143,7 +145,8 @@ Verified constraints — do not waste searches rediscovering these:
   request for French bread means the Wegmans French Baguette.
 - Cookie Crisp comes in one box size, 10.6 oz.
 - Core Power has no 4 pack. The only multipack is a 12 x 14 fl oz case
-  (26g Chocolate 769635, aisle 03B); singles sit separately in 05B.
+  (26g Chocolate 769635, aisle 03B); singles sit separately in 05B. The list
+  uses the 12 pack (qty 1), not singles.
 - Wegmans makes no zipper sandwich bag. The store brand is Press & Close Top
   Sandwich Storage Bags (90 ct, 53353, aisle 19A); Ziploc sits alongside. A
   request for Wegmans zipper sandwich bags means the Press & Close ones.
