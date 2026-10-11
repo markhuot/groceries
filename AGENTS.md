@@ -84,10 +84,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf
 
 **Snacks**
-- **Cape Cod chips:** Individually wrapped multipack, NOT the single large bag.
-  Take the biggest count: Variety Pack, 20 ct (899649; Sea Salt & Vinegar,
-  Original, Sweet Mesquite BBQ). Original-only tops out at 10 ct (899658).
-  Stacy's pita (6 ct) and Wegmans potato chips (18 ct) have no bigger pack.
+- **Chips:** No Cape Cod. Wegmans Potato Chips Multipack, 42 Count (62603) —
+  individually wrapped, the biggest Wegmans-brand count (18 ct is 62602, 10 ct
+  Baby Wavy is 62601). Stacy's pita (6 ct) has no bigger pack.
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
