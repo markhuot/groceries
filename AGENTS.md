@@ -60,6 +60,11 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **General**
 - **Mayonnaise:** Prefer jar packaging over squeeze bottles
 - **Salami:** Prefer "Wegmans Italian Classics Uncured Genoa Salami"
+- **Hard salami (deli, sliced):** Wegmans Italian Classics Uncured Hard Salami
+  (54424, by the lb, Deli)
+- **Muffin mix:** Krusteaz Cinnamon Swirl Crumb Cake & Muffin Mix, 21 oz (156896,
+  aisle 16B). No Krusteaz pumpkin at Cherry Hill, so cinnamon covers "pumpkin or
+  cinnamon".
 - **Raspberry Lemonade:** Prefer "Raspberry Lemonade" not "Lemonade with Raspberry"
 - **Spices:** Prefer McCormick brand
 
