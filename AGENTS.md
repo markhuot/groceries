@@ -296,6 +296,9 @@ page stores the set of checked UUIDs in `localStorage` under
   and write it as `<div class="product" data-uid="...">`.
 - Never reuse or renumber an existing card's UUID — that transfers someone's
   checked state to a different item.
+- To reset the whole list so every card shows as unchecked ("roll the UIDs"),
+  give every card a fresh random UUID at once. Mark asks for this when starting
+  a new shop; it is the one time replacing existing UUIDs is right.
 - Removing a product is safe. The page prunes stored UUIDs that no longer match
   a card on the next save.
 - A card that ships without `data-uid` still works: the script falls back to a
