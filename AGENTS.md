@@ -82,7 +82,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Milk:** Wegmans store brand gallons — Vitamin D Whole (94427) and 1% Low Fat
   (55066), both Dairy
 - **Chobani Flip:** 4 x 4.5 oz value packs (Dairy); Cookies & Cream is 894420
-- **Greek yogurt:** Plain, Wegmans 0% Nonfat, 4 PACK cups
+- **Greek yogurt:** Plain, Wegmans 0% Greek Plain Nonfat Yogurt, 4 PACK of 5.3 oz
+  cups (43720, Dairy 2)
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
 - **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
   container) — not the brown Garlic Cheese one
