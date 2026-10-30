@@ -65,7 +65,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Muffin mix:** Krusteaz Cinnamon Swirl Crumb Cake & Muffin Mix, 21 oz (156896,
   aisle 16B). No Krusteaz pumpkin at Cherry Hill, so cinnamon covers "pumpkin or
   cinnamon".
-- **Raspberry Lemonade:** Prefer "Raspberry Lemonade" not "Lemonade with Raspberry"
+- **Raspberry Lemonade:** Prefer "Raspberry Lemonade" not "Lemonade with Raspberry".
+  Wegmans Organic Raspberry Lemonade, 64 fl. oz. (21607, 17A)
 - **Spices:** Prefer McCormick brand
 
 **Cheese**
@@ -78,7 +79,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Velveeta:** Smallest loaf carried (1 lb)
 
 **Dairy**
-- **Milk:** Wegmans store brand gallons — Vitamin D Whole and 1% Low Fat
+- **Milk:** Wegmans store brand gallons — Vitamin D Whole (94427) and 1% Low Fat
+  (55066), both Dairy
+- **Chobani Flip:** 4 x 4.5 oz value packs (Dairy); Cookies & Cream is 894420
 - **Greek yogurt:** Plain, Wegmans 0% Nonfat, 4 PACK cups
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
 - **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
@@ -86,7 +89,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
-- **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf
+- **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf (29880, 17 oz)
+- **Potato bread:** Martin's Potato Bread, Sandwich, 18 oz (216540, packaged bread).
+  No Wegmans-brand potato bread shows up.
 
 **Snacks**
 - **Chips:** No Cape Cod. Wegmans Potato Chips Multipack, 42 Count (62603) —
@@ -96,6 +101,12 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
   cocoa spread (4 pack, 58219, aisle 15A). Not Jif To Go cups.
+- **Jif To Go:** only when asked for by name. Creamy, 8.8 oz (956052, 15B).
+- **Pringles lunch packs:** Pringles Original Snack Cups, 8 oz (688055, 14A)
+- **Fruit snacks:** Wegmans Organic Fruit Snack, Gummy, FAMILY PACK 22 ct (48535,
+  14B). No Wegmans fruit snack is named Mixed Berry online; Tropical is 55823.
+- **Oreos (family size, 15A):** Chocolate Creme 902919, Golden Double Stuf 902914.
+  Ellie picks the flavors.
 - **Oreos:** Never Thins. Always the standard-thickness cookie, whatever the
   flavor. Pick the full-size even when only the Thins show as in stock — the
   standard version is worth a look on the shelf rather than an automatic
@@ -105,6 +116,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Olive oil:** Wegmans 100% California Extra Virgin, 33.8 fl. oz.
 - **Vanilla extract:** McCormick All Natural Pure, 4 fl. oz.
 - **Chocolate chips:** Toll House (Nestle) Semi-Sweet Mini, 10 oz — not store brand
+- **Peanut butter:** Wegmans Organic Creamy p.b., FAMILY PACK 2 x 40 oz (40963, 15B)
+- **Sponges:** Wegmans Heavy Duty Scrub Sponges, FAMILY PACK 9 ct (57202, 18B), the
+  green ones
 - **Honey:** Squeeze bottle format — Wegmans Near Our Stores Wild & Raw, 12 oz
   (47842, aisle 15B)
 - **Pizza sauce:** Wegmans Pizza Sauce — the Prepared Foods fresh tub sold by weight,
@@ -125,6 +139,7 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Acai:** Wegmans Organic Frozen Acai Chunks
 
 **Produce**
+- **Sliced apples:** Wegmans Organic Apple Slices, 5 Snack Packs (58110)
 - **Bananas:** Sold by the each, bought by the bunch
 - **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
 
