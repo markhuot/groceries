@@ -146,6 +146,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 
 **Produce**
 - **Sliced apples:** Wegmans Organic Apple Slices, 5 Snack Packs (58110)
+- **Limes:** Large Fresh Limes, loose by the each (92646, $0.39). The 32 oz
+  Wegmans Limes, Bagged (39667, $3.99) can be cheaper; the card notes it
 - **Bananas:** Sold by the each, bought by the bunch
 - **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
 
