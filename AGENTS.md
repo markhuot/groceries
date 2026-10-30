@@ -106,7 +106,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Fruit snacks:** Wegmans Organic Fruit Snack, Gummy, FAMILY PACK 22 ct (48535,
   14B). No Wegmans fruit snack is named Mixed Berry online; Tropical is 55823.
 - **Oreos (family size, 15A):** Chocolate Creme 902919, Golden Double Stuf 902914.
-  Ellie picks the flavors.
+  Ellie picks the flavors. Every Oreo card gets the `fun` class.
+  The fruit snack card carries no note.
 - **Oreos:** Never Thins. Always the standard-thickness cookie, whatever the
   flavor. Pick the full-size even when only the Thins show as in stock — the
   standard version is worth a look on the shelf rather than an automatic
