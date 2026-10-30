@@ -106,6 +106,7 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Vanilla extract:** McCormick All Natural Pure, 4 fl. oz.
 - **Chocolate chips:** Toll House (Nestle) Semi-Sweet Mini, 10 oz — not store brand
 - **Honey:** Squeeze bottle format — Wegmans Near Our Stores Wild & Raw, 12 oz
+  (47842, aisle 15B)
 - **Pizza sauce:** Wegmans Pizza Sauce — the Prepared Foods fresh tub sold by weight,
   NOT the jarred aisle 11B versions (Smooth, Amore, Organic)
 - **Chipotle salsa:** Wegmans Roasted Chipotle Salsa
@@ -168,6 +169,10 @@ Verified constraints — do not waste searches rediscovering these:
   High Protein is a separate item (693242).
 - Deli-counter Gouda: Wegmans Classic Dutch Style Mild Gouda (604589, by the lb).
   The packaged sliced Gouda (34674) is an 8 oz pack, not the counter item.
+- Holiday-shaped butter: only Keller's Sculptures Butter, Turkey Shaped (245087,
+  4 oz) is listed, with no aisle ("See Store Associate"). No Christmas-tree shape
+  shows up online under "keller's sculptures" or "christmas tree butter" (checked
+  late October); look for it on the shelf next to the turkey.
 
 ### Wegmans Website Navigation
 - **Store Location Verification:** At the beginning of each session, confirm the
@@ -211,9 +216,14 @@ Verified constraints — do not waste searches rediscovering these:
 - Use sub-agents (via the Task tool) for individual product searches to prevent token bloat
 - Each sub-agent should return structured data: `{product_name, image_url, aisle_info}`
 - **CRITICAL: NEVER batch HTML updates!** The main agent MUST update `web/index.html` immediately after EACH product lookup completes
-- **Run lookups concurrently:** spawn one sub-agent per product in a single
-  message, each in its own browser tab. Wegmans limits concurrent traffic, so keep
-  it to a handful of tabs at once (a few at a time is fine) rather than dozens
+- **Run lookups concurrently, but gently:** spawn sub-agents in a single message,
+  each in its own browser tab. Wegmans' Akamai bot protection returns "Access
+  Denied" (403) for the whole browser once traffic spikes: four tabs searching at
+  once tripped it within a minute. Keep it to two tabs at most, have each pause
+  ~20-30 s between searches, and prefer typing into the header search box over
+  loading `/shop/search` URLs directly. One serial tab pacing itself this way ran
+  six lookups without a single block. If a block hits, stop all Wegmans traffic
+  for a few minutes before retrying
 - Use TodoWrite tool to track progress through all product lookups
 - **Use the integrated browser:** Wegmans lookups go through the session's built-in
   browser tools (`browser_open`, `browser_content`, `browser_eval`, `browser_click`,
