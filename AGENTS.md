@@ -60,8 +60,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **General**
 - **Mayonnaise:** Prefer jar packaging over squeeze bottles
 - **Salami:** Prefer "Wegmans Italian Classics Uncured Genoa Salami"
-- **Hard salami (deli, sliced):** Wegmans Italian Classics Uncured Hard Salami
-  (54424, by the lb, Deli)
+- **Hard salami (deli, sliced):** the pre-sliced Grab and Go bag from the Deli
+  ("Wegmans IC Uncured Hard Salami", about 0.5 lb each, $8.99/lb), not cut to
+  order at the counter. Two bags replace the old 1 lb counter order. It isn't
+  listed online, so the card uses Mark's photo, `web/img/salami-grab-and-go.jpg`.
 - **Muffin mix:** Krusteaz Cinnamon Swirl Crumb Cake & Muffin Mix, 21 oz (156896,
   aisle 16B). No Krusteaz pumpkin at Cherry Hill, so cinnamon covers "pumpkin or
   cinnamon".
@@ -188,6 +190,11 @@ Verified constraints — do not waste searches rediscovering these:
   High Protein is a separate item (693242).
 - Deli-counter Gouda: Wegmans Classic Dutch Style Mild Gouda (604589, by the lb).
   The packaged sliced Gouda (34674) is an 8 oz pack, not the counter item.
+  Mark's pick is neither: it's the pre-sliced Grab and Go bag from the Deli
+  ("Wegmans Mild Gouda Cheese", about 0.5 lb, $9.49/lb). It isn't listed online,
+  so the card uses Mark's photo, `web/img/gouda-grab-and-go.jpg`. Store-photo
+  images live in `web/img/`, cropped, resized to 900 px and stripped of EXIF
+  (`magick in.jpeg -auto-orient ... -strip`) so no GPS ships with them.
 - Holiday-shaped butter: only Keller's Sculptures Butter, Turkey Shaped (245087,
   4 oz) is listed, with no aisle ("See Store Associate"). No Christmas-tree shape
   shows up online under "keller's sculptures" or "christmas tree butter" (checked
