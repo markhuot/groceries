@@ -131,7 +131,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **Pantry & baking**
 - **Olive oil:** Wegmans 100% California Extra Virgin, 33.8 fl. oz.
 - **Vanilla extract:** McCormick All Natural Pure, 4 fl. oz.
-- **Chocolate chips:** Toll House (Nestle) Semi-Sweet Mini, 10 oz — not store brand
+- **Chocolate chips:** Toll House (Nestle) Semi-Sweet Mini, 10 oz (929322, 16B) — not
+  store brand. Also the pick for "mini semi sweet chocolate"
+- **Pumpkin purée:** Wegmans 100% Pumpkin, Solid Pack, 15 oz (85952, 16B). Organic
+  15 oz is 34564; the 29 oz can is 85955
 - **Peanut butter:** Wegmans Organic Creamy p.b., FAMILY PACK 2 x 40 oz (40963, 15B)
 - **Sponges:** Wegmans Heavy Duty Scrub Sponges, FAMILY PACK 9 ct (57202, 18B), the
   green ones
