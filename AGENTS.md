@@ -79,6 +79,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Sliced cheddar:** Deli counter — Wegmans Sharp White Cheddar, sliced to order
 - **Shredded Mexican:** Wegmans Mexican Fancy Shredded, 8 oz bag
 - **Velveeta:** Smallest loaf carried (1 lb)
+- **Small mozzarella ball:** Wegmans Italian Classics Fresh Mozzarella, 8 oz (25111,
+  Cheese Shop), the smallest fresh ball
+- **Sliced cheese (deli, unspecified):** the Grab and Go mild gouda (see Known
+  Cherry Hill Stock Limits)
 
 **Dairy**
 - **Milk:** Wegmans store brand gallons — Vitamin D Whole (94427) and 1% Low Fat
@@ -89,14 +93,18 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Greek yogurt:** Plain, Wegmans 0% Greek Plain Nonfat Yogurt, 4 PACK of 5.3 oz
   cups (43720, Dairy 2)
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
+  (94177, 1 lb, Dairy 1)
 - **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
   container) — not the brown Garlic Cheese one
+- **Sour cream:** Wegmans Sour Cream, 16 oz (71492, Dairy 3B)
 
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf (29880, 17 oz)
 - **Potato bread:** Martin's Potato Bread, Sandwich, 18 oz (216540, packaged bread).
   No Wegmans-brand potato bread shows up.
+- **Naan (family size):** Wegmans Traditional Naan, FAMILY PACK, 26.45 oz (33538,
+  Packaged Bread). Garlic family pack (39605) is the same size and price.
 
 **Snacks**
 - **Chips:** No Cape Cod. Wegmans Potato Chips Multipack, 42 Count (62603) —
@@ -108,6 +116,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   cocoa spread (4 pack, 58219, aisle 15A). Not Jif To Go cups.
 - **Jif To Go:** only when asked for by name. Creamy, 8.8 oz (956052, 15B).
 - **Pringles lunch packs:** Pringles Original Snack Cups, 8 oz (688055, 14A)
+  — also the pick for "Pringles, single serving pack"
+- **Dried cranberries:** Wegmans Sweetened Dried Cranberries, 6 oz (3193, 16A)
 - **Fruit snacks:** Wegmans Organic Fruit Snack, Gummy, FAMILY PACK 22 ct (48535,
   14B). No Wegmans fruit snack is named Mixed Berry online; Tropical is 55823.
 - **Oreos (family size, 15A):** Chocolate Creme 902919, Golden Double Stuf 902914.
@@ -129,6 +139,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   (47842, aisle 15B)
 - **Pizza sauce:** Wegmans Pizza Sauce — the Prepared Foods fresh tub sold by weight,
   NOT the jarred aisle 11B versions (Smooth, Amore, Organic)
+  — Wegmans Pizza Sauce, Avg. 1 lb (747615)
+- **Pizza dough:** Wegmans White Pizza Dough, 28 oz (62446, Prepared Foods)
+- **Dish soap:** Wegmans Lemon Scent Dish Detergent, 24 fl. oz. (62665, 18B)
 - **Chipotle salsa:** Wegmans Roasted Chipotle Salsa
 - **Chunky salsa:** Tostitos Chunky Salsa, Medium
 - **Aluminum foil:** Largest store-brand roll (Wegmans, 200 sq. ft.)
@@ -153,6 +166,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 
 **Beverages**
 - **Diet Coke:** 10 pack of mini cans (10 x 7.5 fl. oz.)
+- **Ginger ale:** Canada Dry, 12 x 12 fl. oz. cans (89438, 18A). Wegmans makes only
+  a 4 pack of bottles (52503, 17A)
 
 ### Known Cherry Hill Stock Limits
 
@@ -366,6 +381,11 @@ matter where the shell happens to be sitting.
 
 Check `Deploying <name>` in the CLI output before trusting a deploy: it must say
 `groceries`.
+
+**Node comes from fnm.** The `vercel` CLI is a bun global with a node shebang, and
+non-interactive shells have no `node` on PATH (`env: node: No such file or
+directory`). Prefix deploy commands with `eval "$(fnm env)" && fnm use default &&`.
+The same goes for the UUID one-liner below; `uuidgen | tr A-Z a-z` works without node.
 
 **Deploying from a worktree:** point `--cwd` at the worktree you edited, not the
 main checkout. The main checkout doesn't have your edits yet, so deploying it
