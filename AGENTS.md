@@ -109,9 +109,11 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   (18155, Packaged Bread, $3.49). Garlic 2 count (18158) is the same size and price.
 
 **Snacks**
-- **Chips:** No Cape Cod. Wegmans Potato Chips Multipack, 42 Count (62603) —
-  individually wrapped, the biggest Wegmans-brand count (18 ct is 62602, 10 ct
-  Baby Wavy is 62601). Stacy's pita (6 ct) has no bigger pack.
+- **Chips:** No Cape Cod, and not the Wegmans 42 ct multipack (62603). Lay's
+  Snacks Variety Mix, 10 Count (934971, 12A) — individually bagged. Mark also
+  okays "Wegmans brown" potato chips; no product by that name exists online, so
+  the closest guess is Wegmans Original Kettle Cooked, 8.5 oz (55507, 12A R).
+  Stacy's pita (6 ct) has no bigger pack.
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
