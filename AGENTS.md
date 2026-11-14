@@ -156,6 +156,12 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Black icing:** Wilton Icing Writer Black Decorating Tube, 1 oz (701986, 16B) for
   lettering; the 4.25 oz Wilton Black Decorating Icing is 733546
 - **Powdered sugar:** Wegmans Confectioners' 10-X, 2 lb (55590, 16B)
+- **Brown sugar:** Wegmans Light Brown Sugar, 32 oz (55588, 16B right side, section 8).
+  Dark brown, same size, is 55587
+- **Pound cake mix:** Betty Crocker Pound Cake Mix, 16 oz (23497, 16B left side,
+  section 4). Krusteaz Classic, 16.5 oz (909609, 16B) is the fallback
+- **Apple cider:** Wegmans Apple Cider, 64 fl. oz. (50903, Produce, refrigerated).
+  The gallon is 50902
 - **"RIP cookies" (graveyard-cake tombstones):** Lotus Biscoff Cookies, 8.8 oz
   (968142, 15A); Goya Lady Fingers, 7 oz (595244, 10B) is the alternative. Nothing
   called "Kingsmen" is listed online
