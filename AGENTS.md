@@ -120,7 +120,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Dried cranberries:** Wegmans Sweetened Dried Cranberries, 6 oz (3193, 16A)
 - **Fruit snacks:** Wegmans Organic Fruit Snack, Gummy, FAMILY PACK 22 ct (48535,
   14B). No Wegmans fruit snack is named Mixed Berry online; Tropical is 55823.
-- **Oreos (family size, 15A):** Chocolate Creme 902919, Golden Double Stuf 902914.
+- **Oreos (family size, 15A):** Original 902913 ("regular Oreos"), Golden 902917
+  ("vanilla Oreos"), Chocolate Creme 902919, Golden Double Stuf 902914. 902915 is
+  Double Stuf chocolate and 902918 is Lemon, not the original.
   Ellie picks the flavors. Every Oreo card gets the `fun` class.
   The fruit snack card carries no note.
 - **Oreos:** Never Thins. Always the standard-thickness cookie, whatever the
@@ -143,6 +145,14 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Pizza sauce:** Wegmans Pizza Sauce — the Prepared Foods fresh tub sold by weight,
   NOT the jarred aisle 11B versions (Smooth, Amore, Organic)
   — Wegmans Pizza Sauce, Avg. 1 lb (747615)
+- **Chocolate cake mix:** Betty Crocker Super Moist Chocolate Fudge, 13.25 oz
+  (912656, 16B). Devil's Food (912657) and Triple Chocolate Fudge (912563) sit alongside
+- **Black icing:** Wilton Icing Writer Black Decorating Tube, 1 oz (701986, 16B) for
+  lettering; the 4.25 oz Wilton Black Decorating Icing is 733546
+- **Powdered sugar:** Wegmans Confectioners' 10-X, 2 lb (55590, 16B)
+- **"RIP cookies" (graveyard-cake tombstones):** Lotus Biscoff Cookies, 8.8 oz
+  (968142, 15A); Goya Lady Fingers, 7 oz (595244, 10B) is the alternative. Nothing
+  called "Kingsmen" is listed online
 - **Pizza dough:** Wegmans White Pizza Dough, 28 oz (62446, Prepared Foods)
 - **Dish soap:** Wegmans Lemon Scent Dish Detergent, 24 fl. oz. (62665, 18B)
 - **Chipotle salsa:** Wegmans Roasted Chipotle Salsa
