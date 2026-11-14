@@ -135,7 +135,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   substitution.
 
 **Pantry & baking**
-- **Olive oil:** Wegmans 100% California Extra Virgin, 33.8 fl. oz.
+- **Olive oil:** Cobram Estate Extra Virgin California Robust Flavor, 25.4 fl. oz.
+  (968595, 11B right side, section 13) — not the store brand. Wegmans 100%
+  California Extra Virgin, 33.8 fl. oz. (49125, 11B) is the fallback
 - **Vanilla extract:** McCormick All Natural Pure, 4 fl. oz.
 - **Chocolate chips:** Toll House (Nestle) Semi-Sweet Mini, 10 oz (929322, 16B) — not
   store brand. Also the pick for "mini semi sweet chocolate"
