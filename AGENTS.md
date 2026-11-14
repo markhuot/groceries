@@ -105,6 +105,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   No Wegmans-brand potato bread shows up.
 - **Naan (family size):** Wegmans Traditional Naan, FAMILY PACK, 26.45 oz (33538,
   Packaged Bread). Garlic family pack (39605) is the same size and price.
+- **Naan (regular / non-family):** Wegmans Traditional Naan, 2 Pack, 8.8 oz
+  (18155, Packaged Bread, $3.49). Garlic 2 count (18158) is the same size and price.
 
 **Snacks**
 - **Chips:** No Cape Cod. Wegmans Potato Chips Multipack, 42 Count (62603) —
