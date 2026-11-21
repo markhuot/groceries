@@ -114,6 +114,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   okays "Wegmans brown" potato chips; no product by that name exists online, so
   the closest guess is Wegmans Original Kettle Cooked, 8.5 oz (55507, 12A R).
   Stacy's pita (6 ct) has no bigger pack.
+- **SunChips (individually packed):** Sun Chips Assorted Whole Grain Snacks,
+  18 ct snack packs, 18 oz (948170, 12A right side, section 15). No single-flavor
+  multipack; the 7 oz bags sit in 14A.
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
@@ -264,6 +267,9 @@ Verified constraints — do not waste searches rediscovering these:
     click the store-name button in the header, type `Cherry Hill, NJ` into "Enter City or
     Zip", and press Select on the Cherry Hill (2100 Route 70 West) row. Reload and
     re-check the header.
+    Typing the zip `08002` into that field (character by character, so the
+    input events fire) lists Cherry Hill second, right under the current store.
+    The browser fell back to Harrison again in November 2026, so always check.
 - **Search URL:** use `https://www.wegmans.com/shop/search?query=<url-encoded+terms>`.
   The older `https://www.wegmans.com/search?q=...` form is dead and returns
   "This page is no longer available" — an error page that is easy to mistake for
