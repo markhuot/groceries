@@ -94,9 +94,15 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   cups (43720, Dairy 2)
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
   (94177, 1 lb, Dairy 1)
-- **Margarine:** Country Crock Original Spread Tub, 15 oz (625045, Dairy 1 R,
-  section 10). Wegmans makes no margarine. Land O Lakes Margarine Sticks, 16 oz
-  (946188) sit alongside
+- **Margarine:** sticks, not a tub. Land O Lakes Margarine Sticks, 16 oz (946188,
+  Dairy 1 R, section 10). Wegmans makes no margarine; Country Crock Original
+  Tub, 15 oz (625045) sits alongside
+- **Cream cheese (16 oz):** Wegmans Cream Cheese 2 Pack, two 8 oz bars (58959,
+  Dairy 3A). Soft tub 16 oz is 29516; Philadelphia 16 oz is 613477
+- **Heavy cream (small):** Wegmans Heavy Cream, Pint, 16 fl. oz. (58943, Dairy 4).
+  No half pint is listed; the quart is 58945
+- **Caramel sauce:** Smucker's Caramel Flavored Topping, 12.25 oz (153504, Frozen
+  Foods, with the ice cream toppings). No Wegmans-brand caramel sauce
 - **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
   container) — not the brown Garlic Cheese one
 - **Sour cream:** Wegmans Sour Cream, 16 oz (71492, Dairy 3B)
