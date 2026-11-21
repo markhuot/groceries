@@ -94,6 +94,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   cups (43720, Dairy 2)
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
   (94177, 1 lb, Dairy 1)
+- **Margarine:** Country Crock Original Spread Tub, 15 oz (625045, Dairy 1 R,
+  section 10). Wegmans makes no margarine. Land O Lakes Margarine Sticks, 16 oz
+  (946188) sit alongside
 - **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
   container) — not the brown Garlic Cheese one
 - **Sour cream:** Wegmans Sour Cream, 16 oz (71492, Dairy 3B)
@@ -101,6 +104,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf (29880, 17 oz)
+- **White bread (Wegmans):** Wegmans Giant White Bread, 22 oz (61724, Packaged
+  Bread). White Bread made with Whole Grain (61771) is a different loaf
 - **Potato bread:** Martin's Potato Bread, Sandwich, 18 oz (216540, packaged bread).
   No Wegmans-brand potato bread shows up.
 - **Naan (family size):** Wegmans Traditional Naan, FAMILY PACK, 26.45 oz (33538,
