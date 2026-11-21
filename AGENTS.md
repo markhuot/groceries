@@ -251,10 +251,10 @@ Verified constraints — do not waste searches rediscovering these:
   so the card uses Mark's photo, `web/img/gouda-grab-and-go.jpg`. Store-photo
   images live in `web/img/`, cropped, resized to 900 px and stripped of EXIF
   (`magick in.jpeg -auto-orient ... -strip`) so no GPS ships with them.
-- Holiday-shaped butter: only Keller's Sculptures Butter, Turkey Shaped (245087,
-  4 oz) is listed, with no aisle ("See Store Associate"). No Christmas-tree shape
-  shows up online under "keller's sculptures" or "christmas tree butter" (checked
-  late October); look for it on the shelf next to the turkey.
+- Holiday-shaped butter: Keller's Sculptures Butter comes as Turkey Shaped
+  (245087) and Christmas Tree Shaped (247069), both 4 oz, $4.99, with no aisle
+  ("See Store Associate"). The tree is seasonal: it wasn't listed in late October
+  and showed up by November 21. Look for it on the shelf next to the turkey.
 
 ### Wegmans Website Navigation
 - **Store Location Verification:** At the beginning of each session, confirm the
