@@ -193,7 +193,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 
 **Frozen**
 - **Battered fish:** Gorton's Beer Battered Fish Fillets, 18.2 oz
-- **Mixed berries:** Wegmans Frozen Mixed Berries, FAMILY PACK
+- **Mixed berries:** Wegmans Frozen Mixed Berries, FAMILY PACK, 48 oz (45977,
+  08B left side, section 13, $8.99)
 - **Acai:** Wegmans Organic Frozen Acai Chunks
 
 **Produce**
