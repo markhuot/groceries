@@ -11,7 +11,7 @@ asking, every time:
 
 - Deploy to production (`vercel deploy --prod`) and purge the CDN cache after any
   change to `web/index.html`.
-- Commit to the worktree's branch as you go, and push that branch after changes.
+- Commit to the worktree's branch as you go, and push it right after every commit.
 - Record new product picks in AGENTS.md.
 
 ## Always deploy after changes
@@ -55,16 +55,17 @@ Expect `x-vercel-cache: MISS` and `age: 0` on the first request after a purge.
 
 ## Committing and pushing
 
-Committing and pushing are automatic. Work happens in a per-ticket git worktree, so
-commits are cheap and stay off `main` until the ticket lands. Commit each change to
-the worktree's branch as you go, in logical steps with clear messages. Do not ask
-first.
+Committing and pushing are automatic. Do not ask first, and do not wait for a merge
+or for the ticket to finish.
 
-Always push the worktree's branch to `origin` after making changes:
+Work happens in a per-ticket git worktree on its own branch. After every commit, push
+that branch to `origin` from the worktree you are working in (the current directory,
+not the main checkout):
 
 ```sh
 git push -u origin HEAD
 ```
 
-Never push to `main` directly; that still needs explicit confirmation. Leave merging
-to the ticket's completion run.
+Commit each change in logical steps with clear messages, and push each time, so the
+remote always has the latest work. `main` is the one exception: never push to it
+directly without explicit confirmation. Merging into `main` is not your job here.
