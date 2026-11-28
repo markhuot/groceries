@@ -85,6 +85,7 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   Cherry Hill Stock Limits)
 
 **Dairy**
+- **Eggs:** Wegmans Grade AA Large Eggs, 12 Count (80133, Dairy)
 - **Milk:** Wegmans store brand gallons — Vitamin D Whole (94427) and 1% Low Fat
   (55066), both Dairy
 - **Chobani Flip:** 4 x 4.5 oz value packs (Dairy); Cookies & Cream is 894420. The Chobani Flip card gets the `fun` class.
@@ -149,6 +150,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   substitution.
 
 **Pantry & baking**
+- **Table salt:** Morton Salt, 26 oz (124524, 16B). No McCormick table salt.
+- **White panko:** Wegmans Plain Panko Breadcrumbs, 8 oz (58782, 11B)
+- **Mike's mayonnaise:** Mike's Amazing Real Mayonnaise, 30 fl. oz. (939968, 12B);
+  the 22 oz (939969) sits alongside
 - **Olive oil:** Cobram Estate Extra Virgin California Robust Flavor, 25.4 fl. oz.
   (968595, 11B right side, section 13) — not the store brand. Wegmans 100%
   California Extra Virgin, 33.8 fl. oz. (49125, 11B) is the fallback
