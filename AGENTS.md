@@ -129,6 +129,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **SunChips (individually packed):** Sun Chips Assorted Whole Grain Snacks,
   18 ct snack packs, 18 oz (948170, 12A right side, section 15). No single-flavor
   multipack; the 7 oz bags sit in 14A.
+- **Pirate's Booty multipack:** Aged White Cheddar Rice and Corn Puffs, 18 oz
+  multipack of 1/2 oz lunch bags (951396, 12A right side, section 13). The 6 oz
+  bag is 946050
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
