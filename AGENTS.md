@@ -77,7 +77,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Monterey Jack:** Cabot Creamery, 8 oz block
 - **Fontina:** BelGioioso, Cheese Shop wedge (sold by weight, ~0.5 lb)
 - **Sliced cheddar:** Deli counter — Wegmans Sharp White Cheddar, sliced to order
-- **Shredded Mexican:** Wegmans Mexican Fancy Shredded, 8 oz bag
+- **Shredded Mexican:** Wegmans Mexican Fancy Shredded, 8 oz bag (33399, Dairy 1
+  right side, section 13). 33450 is the 16 oz; 53072 the 32 oz family pack
+- **Goat cheese crumbles:** Wegmans Fresh Crumbled Goat Cheese, 4 oz (45826,
+  Cheese Shop)
 - **Velveeta:** Smallest loaf carried (1 lb)
 - **Small mozzarella ball:** Wegmans Italian Classics Fresh Mozzarella, 8 oz (25111,
   Cheese Shop), the smallest fresh ball
@@ -92,7 +95,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **String cheese:** Wegmans Part-Skim Mozzarella Cheese Sticks, 12 oz (59462,
   Dairy 1). Not reduced fat, not the family pack
 - **Greek yogurt:** Plain, Wegmans 0% Greek Plain Nonfat Yogurt, 4 PACK of 5.3 oz
-  cups (43720, Dairy 2)
+  cups (43720, Dairy 2). A "large container" means the 32 oz tub: Wegmans 0%
+  Greek Plain Nonfat, 32 oz (25605, Dairy 2 right side, section 7). The 64 oz
+  family pack is 37743; whole-milk 5% 32 oz is 37906 (Dairy 1)
 - **Butter:** Wegmans Salted Sweet Cream Butter Sticks
   (94177, 1 lb, Dairy 1)
 - **Margarine:** sticks, not a tub. Land O Lakes Margarine Sticks, 16 oz (946188,
@@ -210,12 +215,17 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Limes:** Large Fresh Limes, loose by the each (92646, $0.39). The 32 oz
   Wegmans Limes, Bagged (39667, $3.99) can be cheaper; the card notes it
 - **Bananas:** Sold by the each, bought by the bunch
+- **Arugula:** Wegmans Baby Arugula Salad, 5 oz (17718, Produce). Organic 5 oz is
+  34977; Organic FAMILY PACK 11 oz is 39412
 - **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
 
 **Beverages**
 - **Diet Coke:** 10 pack of mini cans (10 x 7.5 fl. oz.)
 - **Ginger ale:** Canada Dry, 12 x 12 fl. oz. cans (89438, 18A). Wegmans makes only
   a 4 pack of bottles (52503, 17A)
+- **Mini ginger ale cans:** Canada Dry Ginger Ale, Mini, 10 x 7.5 fl. oz. (694541,
+  18A right side, section 8). No Wegmans-brand mini; Zero Sugar minis are 808486
+- **Protein shakes:** means the Core Power 26g chocolate 12 pack (769635, 03B)
 
 ### Known Cherry Hill Stock Limits
 
