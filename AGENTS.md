@@ -112,6 +112,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Finishing butter:** Wegmans Organic Garlic & Parsley (44329, Dairy 1, the green
   container) — not the brown Garlic Cheese one
 - **Sour cream:** Wegmans Sour Cream, 16 oz (71492, Dairy 3B)
+- **Whipped cream:** Cabot Creamery Whipped Cream, 14 oz (684498, Dairy 1B left
+  side, section 2). Wegmans Whipped Heavy Cream and Reddi Wip sit in Dairy 1 L,
+  section 15
 
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
