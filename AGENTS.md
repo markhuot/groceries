@@ -145,6 +145,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Pirate's Booty multipack:** Aged White Cheddar Rice and Corn Puffs, 18 oz
   multipack of 1/2 oz lunch bags (951396, 12A right side, section 13). The 6 oz
   bag is 946050
+- **Cajun bar mix ("Sizzler"):** Wegmans Cajun Style Snack Mix, 14 oz (61505,
+  16A right side, section 1). Nothing named "Sizzler" comes up on Wegmans
+  (searches for sizzler/sizzlers only return Graza olive oil), and it's the only
+  Cajun snack or nut mix online for Cherry Hill.
 - **Pretzels:** Wegmans Garlic Parmesan Pretzel Pieces, 10 oz
 - **Granola bars:** Nature Valley Sweet & Salty Nut, Peanut variety
 - **Peanut butter dippers:** Wegmans Peanut Butter Dippers, the wafer sticks with
