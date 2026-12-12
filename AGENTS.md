@@ -143,8 +143,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   18 ct snack packs, 18 oz (948170, 12A right side, section 15). No single-flavor
   multipack; the 7 oz bags sit in 14A.
 - **Pirate's Booty multipack:** Aged White Cheddar Rice and Corn Puffs, 18 oz
-  multipack of 1/2 oz lunch bags (951396, 12A right side, section 13). The 6 oz
-  bag is 946050
+  multipack of 1/2 oz lunch bags (951396, 12A right side, section 13). 946050
+  ("6 oz", 12A R section 14) is also individually wrapped: six 1 oz bags.
+- **Pirate's Booty, not individually wrapped:** Pirates Booty Aged White Cheddar,
+  18 oz single bag (818031, 13A left side, section 1, $7.49). A 4 oz bag is 138186.
 - **Cajun bar mix ("Sizzler"):** Wegmans Cajun Style Snack Mix, 14 oz (61505,
   16A right side, section 1). Nothing named "Sizzler" comes up on Wegmans
   (searches for sizzler/sizzlers only return Graza olive oil), and it's the only
