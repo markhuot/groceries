@@ -131,11 +131,14 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   (18155, Packaged Bread, $3.49). Garlic 2 count (18158) is the same size and price.
 
 **Snacks**
-- **Chips:** No Cape Cod, and not the Wegmans 42 ct multipack (62603). Lay's
+- **Chips:** Not the Wegmans 42 ct multipack (62603). Lay's
   Snacks Variety Mix, 10 Count (934971, 12A) — individually bagged. Mark also
   okays "Wegmans brown" potato chips; no product by that name exists online, so
   the closest guess is Wegmans Original Kettle Cooked, 8.5 oz (55507, 12A R).
   Stacy's pita (6 ct) has no bigger pack.
+- **Cape Cod individual packs:** Cape Cod Kettle Cooked Potato Chips, Original,
+  10 ct (899658, 12A left side, section 3). 40% Less Fat 10 ct is 899657; the
+  20 ct variety pack (899649) is in section 2. Only when Cape Cod is named.
 - **SunChips (individually packed):** Sun Chips Assorted Whole Grain Snacks,
   18 ct snack packs, 18 oz (948170, 12A right side, section 15). No single-flavor
   multipack; the 7 oz bags sit in 14A.
@@ -167,6 +170,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **White panko:** Wegmans Plain Panko Breadcrumbs, 8 oz (58782, 11B)
 - **Mike's mayonnaise:** Mike's Amazing Real Mayonnaise, 30 fl. oz. (939968, 12B);
   the 22 oz (939969) sits alongside
+- **Everything bagel seasoning:** Wegmans Everything Bagel Seasoning Shak'r,
+  3.2 oz (48460, 16B right side, section 10). No McCormick version is listed
 - **Olive oil:** Cobram Estate Extra Virgin California Robust Flavor, 25.4 fl. oz.
   (968595, 11B right side, section 13) — not the store brand. Wegmans 100%
   California Extra Virgin, 33.8 fl. oz. (49125, 11B) is the fallback
