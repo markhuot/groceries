@@ -11,7 +11,7 @@ asking, every time:
 
 - Deploy to production (`vercel deploy --prod`) and purge the CDN cache after any
   change to `web/index.html`.
-- Commit to the worktree's branch as you go, and push it right after every commit.
+- Commit to `main` as you go, and push `main` right after every commit.
 - Record new product picks in AGENTS.md.
 
 ## Always deploy after changes
@@ -55,17 +55,19 @@ Expect `x-vercel-cache: MISS` and `age: 0` on the first request after a purge.
 
 ## Committing and pushing
 
-Committing and pushing are automatic. Do not ask first, and do not wait for a merge
-or for the ticket to finish.
+All work happens directly on `main`. The list deploys to one shared URL, so two
+branches deployed side by side overwrite each other's list. Don't create a branch,
+not even a per-ticket one, and don't move work onto one.
 
-Work happens in a per-ticket git worktree on its own branch. After every commit, push
-that branch to `origin` from the worktree you are working in (the current directory,
-not the main checkout):
+Committing and pushing are automatic. Do not ask first. After every commit, bring
+in what other threads pushed, then push `main`:
 
 ```sh
-git push -u origin HEAD
+git pull --rebase origin main
+git push origin main
 ```
 
-Commit each change in logical steps with clear messages, and push each time, so the
-remote always has the latest work. `main` is the one exception: never push to it
-directly without explicit confirmation. Merging into `main` is not your job here.
+Other threads may be working on `main` at the same time, so pull before you
+deploy, too: deploy the list with everyone's changes, not a copy that's missing
+someone else's. Never force-push `main`. If a rebase conflicts in `web/index.html`,
+keep both sides' cards (each has its own `data-uid`), then redeploy.
