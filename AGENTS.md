@@ -223,7 +223,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
 
 **Beverages**
-- **Diet Coke:** 10 pack of mini cans (10 x 7.5 fl. oz.)
+- **Diet Coke:** 10 pack of mini cans, Diet Coke Soda Cans 10 x 7.5 fl. oz.
+  (680698, 18A left side, section 3)
 - **Ginger ale:** Canada Dry, 12 x 12 fl. oz. cans (89438, 18A). Wegmans makes only
   a 4 pack of bottles (52503, 17A)
 - **Mini ginger ale cans:** Canada Dry Ginger Ale, Mini, 10 x 7.5 fl. oz. (694541,
