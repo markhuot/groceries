@@ -119,6 +119,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf (29880, 17 oz)
+- **Everything bagels (6 pack):** Wegmans 6 Pack Everything Bagels, 21 oz (47635,
+  Fresh Bakery, $7.00). Packaged alternative: Thomas' Everything Bagels, 6 count (975344)
 - **White bread (Wegmans):** Wegmans Giant White Bread, 22 oz (61724, Packaged
   Bread). White Bread made with Whole Grain (61771) is a different loaf
 - **Potato bread:** Martin's Potato Bread, Sandwich, 18 oz (216540, packaged bread).
