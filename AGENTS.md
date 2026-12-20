@@ -119,6 +119,11 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf (29880, 17 oz)
+- **Cinnamon buns:** Wegmans Iced Cinnamon Buns 4 Pack, 22 oz (61536, Fresh
+  Bakery, $10.00). "x2" means two 4 packs. Pillsbury tubes sit in Dairy 1B L,
+  sections 3-4
+- **French toast muffins:** Wegmans French Toast Mini Muffins, 13 oz (59602,
+  Packaged Bread, $4.99). The FAMILY PACK 22 oz (59603) is in Fresh Bakery
 - **Everything bagels (6 pack):** Wegmans 6 Pack Everything Bagels, 21 oz (47635,
   Fresh Bakery, $7.00). Packaged alternative: Thomas' Everything Bagels, 6 count (975344)
 - **White bread (Wegmans):** Wegmans Giant White Bread, 22 oz (61724, Packaged
