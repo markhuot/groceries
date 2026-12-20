@@ -89,8 +89,9 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 
 **Dairy**
 - **Eggs:** Wegmans Grade AA Large Eggs, 12 Count (80133, Dairy)
-- **Milk:** Wegmans store brand gallons — Vitamin D Whole (94427) and 1% Low Fat
-  (55066), both Dairy
+- **Milk:** Wegmans store brand. Half gallons: Vitamin D Whole (93986, Dairy 3
+  left side section 12) and 1% Low Fat (93992, Dairy 3 left side section 10).
+  Gallons are Vitamin D Whole (94427) and 1% Low Fat (55066), both Dairy.
 - **Chobani Flip:** 4 x 4.5 oz value packs (Dairy); Cookies & Cream is 894420. The Chobani Flip card gets the `fun` class.
 - **String cheese:** Wegmans Part-Skim Mozzarella Cheese Sticks, 12 oz (59462,
   Dairy 1). Not reduced fat, not the family pack
