@@ -242,6 +242,8 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Limes:** Large Fresh Limes, loose by the each (92646, $0.39). The 32 oz
   Wegmans Limes, Bagged (39667, $3.99) can be cheaper; the card notes it
 - **Bananas:** Sold by the each, bought by the bunch
+- **Caesar salad bag:** Wegmans Caesar Salad Kit (58714, Produce, $4.99). Classic
+  Caesar Kit (59426) is the same price; Light (56118) and Amore (54097) sit alongside
 - **Arugula:** Wegmans Baby Arugula Salad, 5 oz (17718, Produce). Organic 5 oz is
   34977; Organic FAMILY PACK 11 oz is 39412
 - **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
@@ -253,6 +255,11 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   a 4 pack of bottles (52503, 17A)
 - **Mini ginger ale cans:** Canada Dry Ginger Ale, Mini, 10 x 7.5 fl. oz. (694541,
   18A right side, section 8). No Wegmans-brand mini; Zero Sugar minis are 808486
+- **Orange Gatorade:** Gatorade Orange Thirst Quencher, 8 x 20 fl. oz. (182419,
+  17A right side, section 3). 6 x 12 oz is 333614 (section 2); single 28 oz is 875241
+- **White grape juice:** Wegmans Organic 100% White Grape Juice, 64 fl. oz. (20611,
+  13B left side, section 13). No non-organic Wegmans plain white grape is listed;
+  Welch's 64 oz (74773) is in section 12
 - **Protein shakes:** means the Core Power 26g chocolate 12 pack (769635, 03B)
 
 ### Known Cherry Hill Stock Limits
