@@ -243,8 +243,10 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 - **Limes:** Large Fresh Limes, loose by the each (92646, $0.39). The 32 oz
   Wegmans Limes, Bagged (39667, $3.99) can be cheaper; the card notes it
 - **Bananas:** Sold by the each, bought by the bunch
-- **Caesar salad bag:** Wegmans Caesar Salad Kit (58714, Produce, $4.99). Classic
-  Caesar Kit (59426) is the same price; Light (56118) and Amore (54097) sit alongside
+- **Caesar salad bag:** Wegmans Classic Caesar Salad Kit, 15.87 oz (59426, Produce,
+  $4.99). It's the bagged one. The plain "Wegmans Caesar Salad Kit" (58714, same price)
+  is a plastic clamshell ("long-lasting", greenhouse greens), so don't use it. Light
+  (56118) and Amore (54097) sit alongside
 - **Arugula:** Wegmans Baby Arugula Salad, 5 oz (17718, Produce). Organic 5 oz is
   34977; Organic FAMILY PACK 11 oz is 39412
 - **Corn:** Fresh ears, sold per ear (Wegmans Sweet Corn, 1 each)
