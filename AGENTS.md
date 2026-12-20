@@ -136,11 +136,13 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
   (18155, Packaged Bread, $3.49). Garlic 2 count (18158) is the same size and price.
 
 **Snacks**
-- **Chips:** Not the Wegmans 42 ct multipack (62603). Lay's
-  Snacks Variety Mix, 10 Count (934971, 12A) — individually bagged. Mark also
-  okays "Wegmans brown" potato chips; no product by that name exists online, so
-  the closest guess is Wegmans Original Kettle Cooked, 8.5 oz (55507, 12A R).
-  Stacy's pita (6 ct) has no bigger pack.
+- **Variety pack chips:** Wegmans Potato Chips Multipack, 42 Count (62603, 12A
+  left side, section 1, $15.99), the biggest Wegmans-brand pack: 12 Wavy, 8
+  Original, 8 Sour Cream & Onion, 8 Salt & Vinegar, 6 BBQ. The 18 ct (62602) sits
+  beside it. Lay's Snacks Variety Mix, 10 Count (934971, 12A) is the name-brand
+  option. Mark also okays "Wegmans brown" potato chips; no product by that name
+  exists online, so the closest guess is Wegmans Original Kettle Cooked, 8.5 oz
+  (55507, 12A R). Stacy's pita (6 ct) has no bigger pack.
 - **Cape Cod individual packs:** Cape Cod Kettle Cooked Potato Chips, Original,
   10 ct (899658, 12A left side, section 3). 40% Less Fat 10 ct is 899657; the
   20 ct variety pack (899649) is in section 2. Only when Cape Cod is named.
