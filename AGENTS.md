@@ -119,9 +119,11 @@ than re-deciding. Sizes are the ones that worked at Cherry Hill.
 **Bakery**
 - **Baguette:** Wegmans French Baguette, Fresh Bakery (not packaged bread aisle)
 - **Sourdough:** Wegmans Organic Sourdough Bread, Fresh Bakery round loaf (29880, 17 oz)
-- **Cinnamon buns:** Wegmans Iced Cinnamon Buns 4 Pack, 22 oz (61536, Fresh
-  Bakery, $10.00). "x2" means two 4 packs. Pillsbury tubes sit in Dairy 1B L,
-  sections 3-4
+- **Cinnamon buns:** Pillsbury Original Icing Cinnamon Rolls, 12.4 oz tube
+  (94272, Dairy 1B left side, section 3, $3.49), the refrigerated ones, not the
+  bakery. "x2" means two tubes. Grands! Flaky Original Icing 17.5 oz (663182) is
+  in section 4; Cream Cheese Icing 12.4 oz (139106) sits beside. The bakery's
+  Wegmans Iced Cinnamon Buns 4 Pack (61536, Fresh Bakery) is the fallback
 - **French toast muffins:** Wegmans French Toast Mini Muffins, 13 oz (59602,
   Packaged Bread, $4.99). The FAMILY PACK 22 oz (59603) is in Fresh Bakery
 - **Everything bagels (6 pack):** Wegmans 6 Pack Everything Bagels, 21 oz (47635,
