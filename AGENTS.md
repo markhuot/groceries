@@ -279,7 +279,7 @@ Verified constraints — do not waste searches rediscovering these:
   form (French Baguette 12 oz, Sliced French Baguette, Demi, Multigrain Demi).
   The only items literally named "French Bread" are packaged or frozen. A
   request for French bread means the Wegmans French Baguette.
-- Cookie Crisp comes in one box size, 10.6 oz.
+- Cookie Crisp comes in one box size, 10.6 oz (770696, aisle 14B).
 - Core Power has no 4 pack. The only multipack is a 12 x 14 fl oz case
   (26g Chocolate 769635, aisle 03B); singles sit separately in 05B. The list
   uses the 12 pack (qty 1), not singles.
